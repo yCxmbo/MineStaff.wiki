@@ -1,7 +1,7 @@
 
 ---
 
-## 4. **Commands & Permissions**
+## **Commands & Permissions**
 ```markdown
 # Commands & Permissions
 
